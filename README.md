@@ -1,1 +1,3 @@
-# gif-finder
+# gif-finder(The Odin project Exercise)
+
+Just a basic gif finder.....
